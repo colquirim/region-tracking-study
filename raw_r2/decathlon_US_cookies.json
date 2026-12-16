@@ -1,0 +1,114 @@
+{
+ "pre": [
+  {
+   "name": "_shopify_essential",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826467248.887792,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "localization",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826467258.962953,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "cart_currency",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1796140858.963075,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.decathlon.com",
+   "path": "/",
+   "expires": 1794933057.283433,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shopify_cmp",
+   "domain": ".decathlon.com",
+   "path": "/",
+   "expires": 1826488858.96313,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_shop_app_essential",
+   "domain": ".shop.app",
+   "path": "/",
+   "expires": 1826467259.516605,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "_shopify_essential",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826467248.887792,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "localization",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826467281.700114,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "cart_currency",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1796140884.143304,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.decathlon.com",
+   "path": "/",
+   "expires": 1794933057.283433,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shop_app_essential",
+   "domain": ".shop.app",
+   "path": "/",
+   "expires": 1826467259.516605,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shopify_cmp",
+   "domain": ".decathlon.com",
+   "path": "/",
+   "expires": 1826488881.700335,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

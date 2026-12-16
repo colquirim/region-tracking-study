@@ -1,0 +1,69 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.canon",
+   "path": "/",
+   "expires": 1826459169,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "AWSALB",
+   "domain": "global.canon",
+   "path": "/",
+   "expires": 1795527971.350123,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "AWSALBCORS",
+   "domain": "global.canon",
+   "path": "/",
+   "expires": 1795527971.350296,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".global.canon",
+   "path": "/",
+   "expires": 1826459177,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "AWSALB",
+   "domain": "global.canon",
+   "path": "/",
+   "expires": 1795527983.244241,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "AWSALBCORS",
+   "domain": "global.canon",
+   "path": "/",
+   "expires": 1795527983.244354,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.canon",
+   "path": "/",
+   "expires": 1826459183,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

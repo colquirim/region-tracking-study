@@ -1,0 +1,105 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826459236,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ra",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1829483236.325021,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ak_bmsc",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1794930432.823893,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "Rp",
+   "domain": ".rakuten.co.jp",
+   "path": "/",
+   "expires": 1829483237.488355,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "rat_v",
+   "domain": ".rakuten.co.jp",
+   "path": "/",
+   "expires": 1794925037.488479,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "_ra",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1829483236.325021,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ak_bmsc",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1794930432.823893,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "Rp",
+   "domain": ".rakuten.co.jp",
+   "path": "/",
+   "expires": 1829483237.488355,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "rat_v",
+   "domain": ".rakuten.co.jp",
+   "path": "/",
+   "expires": 1794925037.488479,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826459245,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826459252,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

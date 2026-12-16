@@ -1,0 +1,22 @@
+{
+ "pre": [
+  {
+   "name": "__cf_bm",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1794937184.060837,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_cfuvid",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ]
+}

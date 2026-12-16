@@ -1,0 +1,14 @@
+{
+ "pre": [],
+ "reload": [
+  {
+   "name": "do-consent",
+   "domain": "www.bosch.com",
+   "path": "/",
+   "expires": 1801680197,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

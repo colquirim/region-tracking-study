@@ -1,0 +1,204 @@
+{
+ "pre": [
+  {
+   "name": "_shopify_essential",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826458927.55378,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "localization",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826458928.488579,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "cart_currency",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1796132530.629017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shopify_cmp",
+   "domain": ".decathlon.com",
+   "path": "/",
+   "expires": 1826480528.488778,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.decathlon.com",
+   "path": "/",
+   "expires": 1794924728.356839,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "sgcr_cookieValue",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shop_app_essential",
+   "domain": ".shop.app",
+   "path": "/",
+   "expires": 1826458929.047963,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "osid",
+   "domain": ".decathlon.com",
+   "path": "/",
+   "expires": 1826458929,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "returngo_customer_id",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1795009329,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__uidcei",
+   "domain": ".aggle.net",
+   "path": "/",
+   "expires": 1826458930.009428,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "_shopify_essential",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826458927.55378,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "localization",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1826458947.611885,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "cart_currency",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1796132548.624343,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.decathlon.com",
+   "path": "/",
+   "expires": 1794924728.356839,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "sgcr_cookieValue",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shop_app_essential",
+   "domain": ".shop.app",
+   "path": "/",
+   "expires": 1826458929.047963,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "osid",
+   "domain": ".decathlon.com",
+   "path": "/",
+   "expires": 1826458947,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "returngo_customer_id",
+   "domain": "www.decathlon.com",
+   "path": "/",
+   "expires": 1795009347,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__uidcei",
+   "domain": ".aggle.net",
+   "path": "/",
+   "expires": 1826458947.82826,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_shopify_cmp",
+   "domain": ".decathlon.com",
+   "path": "/",
+   "expires": 1826480547.611966,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "PHPSESSID",
+   "domain": "www.decathlon-united.media",
+   "path": "/",
+   "expires": 1794933751.530921,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "didomi_token",
+   "domain": ".decathlon-united.media",
+   "path": "/",
+   "expires": 1826545351,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

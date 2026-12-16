@@ -1,0 +1,186 @@
+{
+ "pre": [
+  {
+   "name": "pa_privacy",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1829051017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_pc_c",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1826459017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_pc_st",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_pc_t",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1826459017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_pcid",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1829051017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_pctx",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1829051017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "RT",
+   "domain": ".www.dw.com",
+   "path": "/",
+   "expires": 1795527817,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cmpconsentx70166",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1796132617,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cmpcccx70166",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1796132617,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "_pc_lr",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  }
+ ],
+ "reload": [
+  {
+   "name": "pa_privacy",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1829051017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_pc_c",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1826459017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_pc_st",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_pc_t",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1826459030,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_pcid",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1829051017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_pctx",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1829051017,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cmpconsentx70166",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1796132625,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cmpcccx70166",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": 1796132625,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "RT",
+   "domain": ".www.dw.com",
+   "path": "/",
+   "expires": 1795527830,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_pc_lr",
+   "domain": ".dw.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  }
+ ]
+}

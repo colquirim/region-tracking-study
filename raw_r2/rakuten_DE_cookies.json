@@ -1,0 +1,33 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826470390,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826470398,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826470404,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

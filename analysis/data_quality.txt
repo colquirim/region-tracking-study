@@ -1,0 +1,18 @@
+DATA QUALITY
+[main] 204 visit(s) loaded from 204 row(s)
+[main] restricted to 17 of 17 sites by --shortlist
+[prescreen] using results.csv found in this folder (use --no-prescreen to skip)
+[prescreen] CH: 300 site(s), dated 2026-11-03 to 2026-11-08
+[prescreen] DE: 300 site(s), dated 2026-11-07 to 2026-11-08
+[prescreen] HK: 300 site(s), dated 2026-11-07 to 2026-11-08
+[prescreen] US: 300 site(s), dated 2026-11-16 to 2026-11-16
+[control] 17 visit(s) loaded from 17 row(s)
+
+Site/region cells with data (valid visits):
+  DE: 17 of 17 sites
+  CH: 17 of 17 sites
+  HK: 17 of 17 sites
+  US (CA): 17 of 17 sites
+
+0 site/region cell(s) have fewer valid rounds than the 3 loaded (their values rest on fewer visits).
+Banner found but reject path not completed (open the screenshots): Amnesty International (CH), Amnesty International (DE), Amnesty International (HK), Amnesty International (US), Greenpeace (CH), Greenpeace (DE), Greenpeace (HK), Greenpeace (US), Hyundai (US), Novo Nordisk (HK)

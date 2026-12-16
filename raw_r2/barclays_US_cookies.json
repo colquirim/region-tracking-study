@@ -1,0 +1,69 @@
+{
+ "pre": [
+  {
+   "name": "AWSALB",
+   "domain": "home.barclays",
+   "path": "/",
+   "expires": 1795535884.581533,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "AWSALBCORS",
+   "domain": "home.barclays",
+   "path": "/",
+   "expires": 1795535884.581626,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826467086,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "AWSALB",
+   "domain": "home.barclays",
+   "path": "/",
+   "expires": 1795535884.581533,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "AWSALBCORS",
+   "domain": "home.barclays",
+   "path": "/",
+   "expires": 1795535884.581626,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826467093,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826467099,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

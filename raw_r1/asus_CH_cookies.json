@@ -1,0 +1,150 @@
+{
+ "pre": [
+  {
+   "name": "__cf_bm",
+   "domain": ".fonts.net",
+   "path": "/",
+   "expires": 1794925003.750352,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ASP.NET_SessionId",
+   "domain": "www.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "RT",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1795528004,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aiAssistant_global",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1820843206.769209,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ApplicationGatewayAffinityCORS",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "ApplicationGatewayAffinity",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "__cf_bm",
+   "domain": ".fonts.net",
+   "path": "/",
+   "expires": 1794925003.750352,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ASP.NET_SessionId",
+   "domain": "www.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aiAssistant_global",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1820843217.946429,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ApplicationGatewayAffinityCORS",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "ApplicationGatewayAffinity",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "isReadCookiePolicyDNT",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1795096011,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isReadCookiePolicyDNTAa",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829483211.98902,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isCookiePolicyAnalytics",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829483211.989057,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isCookiePolicyVideo",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829483211.989092,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "RT",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1795528017,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

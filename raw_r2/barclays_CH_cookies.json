@@ -1,0 +1,33 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826469067,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826469075,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826469080,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

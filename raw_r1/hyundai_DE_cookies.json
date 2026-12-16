@@ -1,0 +1,69 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826460191,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.hyundai.com",
+   "path": "/",
+   "expires": 1794925988.56322,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cflb",
+   "domain": "www.hyundai.com",
+   "path": "/",
+   "expires": 1794931388.563372,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826460199,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826460205,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.hyundai.com",
+   "path": "/",
+   "expires": 1794925988.56322,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cflb",
+   "domain": "www.hyundai.com",
+   "path": "/",
+   "expires": 1794931388.563372,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ]
+}

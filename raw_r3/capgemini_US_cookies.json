@@ -1,0 +1,78 @@
+{
+ "pre": [
+  {
+   "name": "TAsessionID",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": 1794937247,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "notice_behavior",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "TAsessionID",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": 1794937247,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "notice_behavior",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "notice_preferences",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": 1810483851,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "notice_gdpr_prefs",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": 1810483851,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cmapi_gtm_bl",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": 1810483851,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cmapi_cookie_privacy",
+   "domain": ".capgemini.com",
+   "path": "/",
+   "expires": 1810483851,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

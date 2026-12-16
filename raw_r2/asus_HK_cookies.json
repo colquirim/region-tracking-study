@@ -1,0 +1,114 @@
+{
+ "pre": [
+  {
+   "name": "__cf_bm",
+   "domain": ".fonts.net",
+   "path": "/",
+   "expires": 1794933787.821965,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ASP.NET_SessionId",
+   "domain": "www.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aiAssistant_global",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1820851999.5555,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "__cf_bm",
+   "domain": ".fonts.net",
+   "path": "/",
+   "expires": 1794933787.821965,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ASP.NET_SessionId",
+   "domain": "www.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aiAssistant_global",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1820852009.530608,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "isReadCookiePolicyDNT",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1795104802,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isReadCookiePolicyDNTAa",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829492002.188696,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isCookiePolicyAnalytics",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829492002.188725,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isCookiePolicyVideo",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829492002.188757,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "ApplicationGatewayAffinityCORS",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "ApplicationGatewayAffinity",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

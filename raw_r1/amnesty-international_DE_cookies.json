@@ -1,0 +1,40 @@
+{
+ "pre": [
+  {
+   "name": "__cf_bm",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1794926266.368294,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "m",
+   "domain": "m.stripe.com",
+   "path": "/",
+   "expires": 1829484472.937314,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__stripe_mid",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1826460472,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "__stripe_sid",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1794926272,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  }
+ ]
+}

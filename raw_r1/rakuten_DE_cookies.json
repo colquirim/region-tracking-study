@@ -1,0 +1,69 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826460319,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ak_bmsc",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1794931516.657641,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826460328,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "bm_mi",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1794931516.267428,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "bm_sv",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1794931533.267459,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1826460333,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ak_bmsc",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1794931516.831461,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  }
+ ]
+}

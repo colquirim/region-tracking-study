@@ -1,0 +1,114 @@
+{
+ "pre": [
+  {
+   "name": "__cf_bm",
+   "domain": ".fonts.net",
+   "path": "/",
+   "expires": 1794929740.53994,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ASP.NET_SessionId",
+   "domain": "www.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aiAssistant_global",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1820847950.294124,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "__cf_bm",
+   "domain": ".fonts.net",
+   "path": "/",
+   "expires": 1794929740.53994,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ASP.NET_SessionId",
+   "domain": "www.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "isReadCookiePolicyDNT",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1795100753,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isReadCookiePolicyDNTAa",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829487953.592808,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isCookiePolicyAnalytics",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829487953.592833,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "isCookiePolicyVideo",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1829487953.592851,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "ApplicationGatewayAffinityCORS",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "ApplicationGatewayAffinity",
+   "domain": "asus-brand-assistant.asus.com",
+   "path": "/",
+   "expires": -1,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aiAssistant_global",
+   "domain": ".asus.com",
+   "path": "/",
+   "expires": 1820847960.458865,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "pre": [
+  {
+   "name": "geo-country",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "country",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": 1826470262.848842,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "language",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": 1826470262.848867,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "sat_track",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "geo-country",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "country",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": 1826470262.848842,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "language",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": 1826470262.848867,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "sat_track",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ubs_cookie_settings_2.0.4",
+   "domain": ".ubs.com",
+   "path": "/",
+   "expires": 1802796671,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

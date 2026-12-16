@@ -1,0 +1,31 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826471131,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.hyundai.com",
+   "path": "/",
+   "expires": 1794936921.117893,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cflb",
+   "domain": "www.hyundai.com",
+   "path": "/",
+   "expires": 1794942322.234334,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ]
+}

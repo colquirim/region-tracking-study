@@ -1,0 +1,96 @@
+{
+ "pre": [
+  {
+   "name": "BIGipServermx7RRqjaYad53qx47oX/jQ",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS01788cb9",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS0186c3d8",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TCPID",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828889652,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "BIGipServermx7RRqjaYad53qx47oX/jQ",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS01788cb9",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS0186c3d8",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TCPID",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828889652,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TC_PRIVACY",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828630460,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TC_PRIVACY_CENTER",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828630460,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

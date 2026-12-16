@@ -1,0 +1,94 @@
+{
+ "pre": [
+  {
+   "name": "__cf_bm",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1794936676.488786,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "zabUserId",
+   "domain": ".amnesty.org",
+   "path": "/",
+   "expires": 1826470877,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "zsca9ce5c8e3e61437682525db5403e1431",
+   "domain": ".amnesty.org",
+   "path": "/",
+   "expires": 1794936677,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "zft-sdc",
+   "domain": ".amnesty.org",
+   "path": "/",
+   "expires": 1794959999,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "zps-tgr-dts",
+   "domain": ".amnesty.org",
+   "path": "/",
+   "expires": 1826470877,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "zpsCookieMeta",
+   "domain": ".amnesty.org",
+   "path": "/",
+   "expires": 1829494877,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "zfccn",
+   "domain": "pagesense-collect.zoho.eu",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "m",
+   "domain": "m.stripe.com",
+   "path": "/",
+   "expires": 1829494879.208074,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__stripe_mid",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1826470879,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "__stripe_sid",
+   "domain": ".www.amnesty.org",
+   "path": "/",
+   "expires": 1794936679,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  }
+ ]
+}

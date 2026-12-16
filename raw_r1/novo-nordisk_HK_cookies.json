@@ -1,0 +1,13 @@
+{
+ "pre": [
+  {
+   "name": "affinity",
+   "domain": "www.novonordisk.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  }
+ ]
+}

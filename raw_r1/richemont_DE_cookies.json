@@ -1,0 +1,132 @@
+{
+ "pre": [
+  {
+   "name": "ak_bmsc",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1794931548.419417,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "BIGipServermx7RRqjaYad53qx47oX/jQ",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS01788cb9",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS0186c3d8",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TCPID",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828879549,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "bm_sv",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1794931549.913034,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "ak_bmsc",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1794931548.419417,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "BIGipServermx7RRqjaYad53qx47oX/jQ",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS01788cb9",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TS0186c3d8",
+   "domain": "www.richemont.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TCPID",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828879549,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TC_PRIVACY",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828620357,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "TC_PRIVACY_CENTER",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1828620357,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "bm_sv",
+   "domain": ".richemont.com",
+   "path": "/",
+   "expires": 1794931549.319538,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ]
+}

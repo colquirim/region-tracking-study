@@ -1,0 +1,22 @@
+{
+ "pre": [
+  {
+   "name": "greenpeace",
+   "domain": ".www.greenpeace.org",
+   "path": "/",
+   "expires": 1826470001,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "gp_nro",
+   "domain": ".www.greenpeace.org",
+   "path": "/",
+   "expires": 1797526001,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ]
+}

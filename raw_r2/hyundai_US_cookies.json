@@ -1,0 +1,67 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826467550,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.hyundai.com",
+   "path": "/",
+   "expires": 1794933340.991662,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__Secure-YNID",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810483554.188027,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "YSC",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "VISITOR_INFO1_LIVE",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810483554.188083,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "VISITOR_PRIVACY_METADATA",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810483554.188096,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__Secure-ROLLOUT_TOKEN",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810483554.188108,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+comparison,variable,n,agreement,spearman,p,detail
+CH direct vs CH VPN,has_mechanism,17,1.0,,1.0,"direct-only 0, vpn-only 0"
+CH direct vs CH VPN,reject_first_screen,17,1.0,,1.0,"direct-only 0, vpn-only 0"
+CH direct vs CH VPN,reject_done,17,1.0,,1.0,"direct-only 0, vpn-only 0"
+CH direct vs CH VPN,persists,15,0.9333333333333333,,1.0,"direct-only 0, vpn-only 1"
+CH direct vs CH VPN,reject_clicks,15,,1.0,1.0,median difference +0.0
+CH direct vs CH VPN,pre_tracking_domains,17,,0.7696835625638617,0.03125,median difference +0.0
+CH direct vs CH VPN,reload_tracking_domains,15,,0.6750710804664416,0.625,median difference +0.0
+CH direct vs CH VPN,reduction,15,,0.846511703579933,0.25,median difference +0.0

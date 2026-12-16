@@ -1,0 +1,150 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826468108,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.hyundai.com",
+   "path": "/",
+   "expires": 1794933897.778191,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__Secure-YNID",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403121,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "YSC",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "VISITOR_INFO1_LIVE",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403195,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "VISITOR_PRIVACY_METADATA",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403208,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__Secure-ROLLOUT_TOKEN",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403222,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826468115,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.hyundai.com",
+   "path": "/worldwide/en",
+   "expires": 1826468121,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.hyundai.com",
+   "path": "/",
+   "expires": 1794933897.778191,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__Secure-YNID",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403121,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "YSC",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "VISITOR_INFO1_LIVE",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403195,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "VISITOR_PRIVACY_METADATA",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403208,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__Secure-ROLLOUT_TOKEN",
+   "domain": ".youtube.com",
+   "path": "/",
+   "expires": 1810484113.403222,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cflb",
+   "domain": "www.hyundai.com",
+   "path": "/",
+   "expires": 1794939319.00443,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ]
+}

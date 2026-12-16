@@ -1,0 +1,51 @@
+{
+ "pre": [
+  {
+   "name": "wovn_selected_lang",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1828032589.668594,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1828032595,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1828032603,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "wovn_selected_lang",
+   "domain": ".rakuten.com",
+   "path": "/",
+   "expires": 1828032609.265919,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".global.rakuten.com",
+   "path": "/",
+   "expires": 1828032609,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

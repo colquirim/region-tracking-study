@@ -1,0 +1,301 @@
+company,sector,DE,CH,HK,US,banner_regions,qualifies
+3M,industrial,unknown,unknown,unknown,unknown,0,False
+ABB,industrial,unknown,unknown,unknown,unknown,0,False
+Accenture,consulting,banner,banner,none,none,2,False
+Accor,hotel,banner,banner,none,none,2,False
+Adidas,retail,none,none,none,none,0,False
+Adobe,consumer tech,unknown,unknown,unknown,unknown,0,False
+Agoda,travel platform,none,none,none,none,0,False
+AIA,insurance,unknown,unknown,unknown,unknown,0,False
+Air Canada,airline,none,banner,none,none,1,False
+Air France,airline,unknown,unknown,unknown,unknown,0,False
+Airbnb,travel platform,banner,banner,none,banner,3,False
+Airbus,industrial,banner,banner,none,none,2,False
+Al Jazeera,media,banner,banner,none,none,2,False
+Alibaba,e-commerce,none,none,none,none,0,False
+AliExpress,e-commerce,banner,banner,none,none,2,False
+Allianz,insurance,unknown,unknown,unknown,unknown,0,False
+AMD,enterprise tech,unknown,unknown,unknown,unknown,0,False
+American Airlines,airline,unknown,unknown,unknown,unknown,0,False
+American Express,finance,banner,none,none,none,1,False
+Amnesty International,nonprofit,banner,banner,banner,banner,4,True
+Apple,consumer tech,none,none,none,none,0,False
+Associated Press,media,unknown,unknown,unknown,unknown,0,False
+AstraZeneca,pharma,none,banner,none,none,1,False
+Asus,consumer tech,banner,banner,banner,banner,4,True
+Atlassian,software,banner,none,none,none,1,False
+Audi,auto,banner,banner,none,none,2,False
+AXA,insurance,none,banner,none,none,1,False
+Bain & Company,consulting,unknown,unknown,unknown,unknown,0,False
+Barclays,finance,banner,banner,banner,banner,4,True
+BASF,industrial,none,banner,none,none,1,False
+Bayer,pharma,none,none,none,none,0,False
+BBC,media,banner,banner,none,none,2,False
+Beiersdorf,consumer goods,none,banner,none,none,1,False
+Binance,finance,banner,banner,none,none,2,False
+Birkenstock,retail,none,none,none,banner,1,False
+BlackRock,finance,banner,banner,banner,none,3,False
+Bloomberg,media,unknown,unknown,unknown,unknown,0,False
+BMW,auto,banner,banner,none,none,2,False
+BNP Paribas,finance,unknown,unknown,unknown,unknown,0,False
+Boeing,industrial,none,banner,none,none,1,False
+Booking.com,travel platform,banner,none,none,none,1,False
+Bosch,industrial,banner,banner,banner,banner,4,True
+Bose,consumer tech,none,none,none,none,0,False
+Boston Consulting Group,consulting,none,none,none,none,0,False
+British Airways,airline,none,unknown,none,unknown,0,False
+Burberry,luxury,none,none,none,none,0,False
+BYD,auto,none,banner,none,none,1,False
+Canon,consumer tech,banner,banner,banner,banner,4,True
+Canva,software,unknown,unknown,unknown,unknown,0,False
+Capgemini,consulting,banner,banner,banner,banner,4,True
+Carlsberg,consumer goods,banner,banner,none,banner,3,False
+Cartier,luxury,unknown,unknown,unknown,unknown,0,False
+Caterpillar,industrial,unknown,unknown,unknown,unknown,0,False
+Cathay Pacific,airline,unknown,unknown,unknown,unknown,0,False
+Channel NewsAsia,media,none,none,none,none,0,False
+Cisco,software,banner,none,none,none,1,False
+Citi,finance,banner,banner,none,banner,3,False
+Cloudflare,enterprise tech,banner,none,none,none,1,False
+CNBC,media,banner,banner,none,none,2,False
+CNET,media,banner,banner,none,none,2,False
+CNN,media,banner,banner,none,banner,3,False
+Coca-Cola,consumer goods,banner,banner,none,none,2,False
+Coinbase,finance,unknown,unknown,unknown,unknown,0,False
+Colgate-Palmolive,consumer goods,banner,banner,none,none,2,False
+Coursera,education,none,none,none,none,0,False
+Daily Mail,media,unknown,unknown,unknown,unknown,0,False
+Danone,consumer goods,banner,banner,none,none,2,False
+DBS,finance,none,none,none,none,0,False
+Decathlon,retail,banner,banner,banner,banner,4,True
+Dell,consumer tech,unknown,unknown,unknown,unknown,0,False
+Deloitte,consulting,banner,banner,unknown,none,2,False
+Delta,airline,unknown,unknown,unknown,unknown,0,False
+Deutsche Bank,finance,none,none,none,none,0,False
+Deutsche Welle,media,banner,banner,banner,banner,4,True
+DHL,logistics,unknown,unknown,unknown,unknown,0,False
+Discord,platform,banner,none,none,none,1,False
+Disney,platform,banner,none,none,none,1,False
+DJI,consumer tech,banner,none,none,banner,2,False
+Dropbox,software,none,none,none,none,0,False
+Duolingo,education,banner,banner,none,none,2,False
+Dyson,consumer tech,unknown,unknown,unknown,unknown,0,False
+EA,entertainment,unknown,unknown,unknown,unknown,0,False
+eBay,e-commerce,none,none,none,none,0,False
+Edelweiss,airline,unknown,unknown,unknown,unknown,0,False
+edX,education,banner,banner,none,none,2,False
+Emirates,airline,banner,banner,none,none,2,False
+Ericsson,telecom,unknown,unknown,unknown,unknown,0,False
+eToro,finance,banner,banner,none,none,2,False
+Etsy,e-commerce,none,none,none,none,0,False
+Euronews,media,none,none,none,none,0,False
+Expedia,travel platform,none,none,none,none,0,False
+EY,consulting,banner,banner,none,none,2,False
+Facebook,platform,none,none,none,none,0,False
+Farfetch,retail,unknown,unknown,unknown,unknown,0,False
+FedEx,logistics,none,none,none,none,0,False
+Ferrari,auto,none,banner,none,none,1,False
+Figma,software,banner,banner,none,none,2,False
+Financial Times,media,unknown,unknown,unknown,unknown,0,False
+Forbes,media,none,none,none,none,0,False
+Ford,auto,unknown,unknown,unknown,unknown,0,False
+Four Seasons,hotel,unknown,unknown,unknown,unknown,0,False
+Fox News,media,banner,none,none,none,1,False
+Garmin,consumer tech,unknown,banner,unknown,unknown,1,False
+GetYourGuide,travel platform,none,none,none,none,0,False
+GitHub,software,none,none,none,none,0,False
+Goldman Sachs,finance,banner,banner,none,banner,3,False
+Google,consumer tech,banner,banner,none,none,2,False
+GoPro,consumer tech,banner,banner,none,none,2,False
+Greenpeace,nonprofit,banner,banner,banner,banner,4,True
+GSK,pharma,banner,banner,none,banner,3,False
+Gucci,luxury,unknown,unknown,unknown,unknown,0,False
+H&M,retail,unknown,unknown,unknown,unknown,0,False
+Haribo,consumer goods,none,banner,none,none,1,False
+Healthline,health information,banner,banner,none,none,2,False
+Heineken,consumer goods,none,none,none,none,0,False
+Henkel,consumer goods,banner,banner,unknown,unknown,2,False
+Hermes,luxury,none,none,none,none,0,False
+Hertz,car rental,none,none,none,none,0,False
+Hilton,hotel,none,none,none,none,0,False
+Holcim,industrial,banner,banner,none,banner,3,False
+Honda,auto,banner,banner,banner,banner,4,True
+Hotels.com,travel platform,unknown,unknown,unknown,unknown,0,False
+HP,consumer tech,banner,banner,none,none,2,False
+HSBC,finance,banner,banner,banner,banner,4,True
+Huawei,consumer tech,none,none,none,none,0,False
+Hugo Boss,retail,banner,banner,none,none,2,False
+Hyatt,hotel,none,none,none,none,0,False
+Hyundai,auto,banner,banner,banner,banner,4,True
+IBM,software,banner,banner,none,none,2,False
+IHG,hotel,unknown,unknown,unknown,unknown,0,False
+IKEA,retail,unknown,banner,unknown,not visited,1,False
+IMDb,entertainment,none,none,none,none,0,False
+Infosys,consulting,unknown,unknown,unknown,unknown,0,False
+ING,finance,none,banner,none,none,1,False
+Instagram,platform,none,none,none,none,0,False
+Intel,enterprise tech,banner,banner,none,none,2,False
+Interactive Brokers,finance,none,none,none,none,0,False
+Johnson & Johnson,pharma,banner,banner,none,banner,3,False
+JPMorgan Chase,finance,banner,none,none,none,1,False
+Julius Baer,finance,unknown,unknown,unknown,unknown,0,False
+Kayak,travel platform,banner,banner,none,none,2,False
+Kering,luxury,none,banner,none,none,1,False
+Khan Academy,education,banner,banner,none,none,2,False
+Kia,auto,none,none,none,none,0,False
+KLM,airline,unknown,unknown,unknown,unknown,0,False
+Klook,travel platform,none,none,none,none,0,False
+KPMG,consulting,banner,banner,banner,banner,4,True
+Kraft Heinz,consumer goods,none,banner,none,none,1,False
+Kuehne+Nagel,logistics,banner,banner,none,none,2,False
+Lamborghini,auto,banner,banner,none,none,2,False
+Land Rover,auto,none,none,none,none,0,False
+Lego,retail,unknown,unknown,unknown,unknown,0,False
+Lenovo,consumer tech,banner,banner,none,none,2,False
+Levi's,retail,unknown,unknown,unknown,unknown,0,False
+LG,consumer tech,unknown,unknown,unknown,none,0,False
+Lindt,consumer goods,banner,banner,none,none,2,False
+LinkedIn,platform,none,none,none,unknown,0,False
+Logitech,consumer tech,banner,banner,none,none,2,False
+Lonza,pharma,unknown,unknown,unknown,unknown,0,False
+Louis Vuitton,luxury,none,none,none,none,0,False
+Lufthansa,airline,none,none,none,none,0,False
+Lululemon,retail,unknown,unknown,unknown,unknown,0,False
+Lush,retail,unknown,unknown,unknown,unknown,0,False
+LVMH,luxury,unknown,unknown,unknown,unknown,0,False
+Maersk,logistics,none,none,none,none,0,False
+Mandarin Oriental,hotel,banner,banner,none,none,2,False
+Mango,retail,unknown,unknown,unknown,unknown,0,False
+Marriott,hotel,unknown,unknown,unknown,unknown,0,False
+Mastercard,finance,unknown,unknown,unknown,unknown,0,False
+McDonald's,food,unknown,unknown,unknown,unknown,0,False
+McKinsey,consulting,unknown,unknown,unknown,unknown,0,False
+Medium,platform,unknown,unknown,unknown,unknown,0,False
+Mercedes-Benz,auto,unknown,unknown,unknown,unknown,0,False
+Microsoft,consumer tech,none,none,none,none,0,False
+Mondelez,consumer goods,none,banner,none,none,1,False
+Morgan Stanley,finance,unknown,unknown,unknown,unknown,0,False
+Munich Re,insurance,none,none,none,none,0,False
+NBC News,media,banner,none,none,none,1,False
+Nespresso,food,unknown,unknown,unknown,unknown,0,False
+Nestle,food,unknown,unknown,unknown,unknown,0,False
+Netflix,platform,unknown,banner,none,none,1,False
+New Balance,retail,none,none,none,none,0,False
+New York Times,media,none,none,none,none,0,False
+Nike,retail,banner,banner,none,none,2,False
+Nikkei Asia,media,banner,banner,none,none,2,False
+Nintendo,entertainment,banner,none,none,none,1,False
+Nissan,auto,none,banner,none,none,1,False
+Nokia,telecom,unknown,unknown,unknown,unknown,0,False
+Novartis,pharma,banner,banner,none,none,2,False
+Novo Nordisk,pharma,banner,banner,banner,banner,4,True
+NPR,media,banner,banner,banner,none,3,False
+Nvidia,software,banner,banner,banner,none,3,False
+On,retail,banner,banner,none,none,2,False
+Oracle,software,none,none,none,none,0,False
+Patagonia,retail,none,none,none,none,0,False
+PayPal,finance,none,banner,banner,none,2,False
+PepsiCo,consumer goods,none,none,none,none,0,False
+Pfizer,pharma,unknown,unknown,unknown,unknown,0,False
+Philips,consumer tech,banner,banner,none,none,2,False
+Pinterest,platform,banner,none,none,none,1,False
+PlayStation,entertainment,banner,none,none,none,1,False
+Polestar,auto,banner,banner,none,none,2,False
+Politico,media,unknown,unknown,unknown,unknown,0,False
+Porsche,auto,none,none,none,none,0,False
+Procter & Gamble,consumer goods,none,none,none,none,0,False
+Puma,retail,banner,banner,banner,none,3,False
+PwC,consulting,banner,banner,none,none,2,False
+Qatar Airways,airline,unknown,unknown,unknown,unknown,0,False
+Qualcomm,enterprise tech,banner,banner,none,none,2,False
+Rakuten,e-commerce,banner,banner,banner,banner,4,True
+Ralph Lauren,retail,none,none,none,none,0,False
+Razer,consumer tech,unknown,banner,unknown,unknown,1,False
+Red Bull,consumer goods,banner,banner,none,none,2,False
+Reddit,platform,none,none,none,none,0,False
+Reuters,media,none,none,none,none,0,False
+Revolut,finance,unknown,unknown,unknown,unknown,0,False
+Richemont,luxury,banner,banner,banner,banner,4,True
+Roche,pharma,banner,banner,none,none,2,False
+Rolex,luxury,unknown,unknown,unknown,unknown,0,False
+Salesforce,software,unknown,unknown,unknown,unknown,0,False
+Samsung,consumer tech,banner,banner,banner,none,3,False
+Sanofi,pharma,banner,banner,none,none,2,False
+Santander,finance,banner,banner,none,none,2,False
+SAP,software,unknown,unknown,unknown,unknown,0,False
+Schneider Electric,industrial,none,banner,unknown,unknown,1,False
+Sephora,retail,unknown,unknown,unknown,unknown,0,False
+ServiceNow,enterprise tech,unknown,unknown,unknown,unknown,0,False
+Shangri-La,hotel,unknown,unknown,unknown,unknown,0,False
+Shein,e-commerce,none,none,none,unknown,0,False
+Shell,energy,banner,banner,none,banner,3,False
+Shopify,software,banner,banner,none,none,2,False
+Siemens,industrial,none,none,none,none,0,False
+Singapore Airlines,airline,none,none,none,none,0,False
+Sixt,car rental,none,none,none,none,0,False
+Skechers,retail,banner,banner,none,unknown,2,False
+Skyscanner,travel platform,none,none,none,none,0,False
+Slack,software,banner,banner,none,none,2,False
+Snapchat,platform,none,none,none,none,0,False
+Snowflake,enterprise tech,none,banner,none,unknown,1,False
+Societe Generale,finance,none,none,none,none,0,False
+Sonos,consumer tech,banner,none,none,none,1,False
+Sony,consumer tech,unknown,unknown,unknown,unknown,0,False
+South China Morning Post,media,none,none,none,none,0,False
+Spotify,platform,banner,banner,none,none,2,False
+Stack Overflow,platform,banner,banner,unknown,none,2,False
+Standard Chartered,finance,banner,banner,none,none,2,False
+Starbucks,food,none,none,none,banner,1,False
+Swatch,luxury,banner,banner,none,none,2,False
+Swiss,airline,banner,banner,none,unknown,2,False
+Swiss Re,insurance,unknown,unknown,unknown,unknown,0,False
+Swissquote,finance,none,banner,none,none,1,False
+TAG Heuer,luxury,unknown,unknown,unknown,unknown,0,False
+TechCrunch,media,none,none,none,none,0,False
+Temu,e-commerce,banner,banner,none,none,2,False
+Tesla,auto,unknown,unknown,unknown,unknown,0,False
+The Atlantic,media,none,none,none,none,0,False
+The Economist,media,unknown,unknown,unknown,unknown,0,False
+The Guardian,media,none,none,none,none,0,False
+The Telegraph,media,unknown,unknown,unknown,unknown,0,False
+Ticketmaster,entertainment,none,banner,none,none,1,False
+TikTok,platform,banner,banner,none,none,2,False
+TIME,media,banner,banner,none,none,2,False
+Toyota,auto,banner,banner,none,banner,3,False
+Trip.com,travel platform,none,none,none,none,0,False
+TripAdvisor,travel platform,none,none,none,none,0,False
+Turkish Airlines,airline,unknown,unknown,unknown,unknown,0,False
+Twitch,platform,none,none,none,none,0,False
+Uber,platform,banner,banner,none,banner,3,False
+UBS,finance,banner,banner,banner,banner,4,True
+Udemy,education,unknown,unknown,unknown,unknown,0,False
+UNICEF,nonprofit,unknown,banner,banner,unknown,2,False
+Unilever,consumer goods,banner,banner,none,none,2,False
+Uniqlo,retail,unknown,unknown,unknown,unknown,0,False
+United Airlines,airline,unknown,unknown,unknown,unknown,0,False
+Universal Music Group,entertainment,none,none,none,none,0,False
+UPS,logistics,unknown,unknown,unknown,unknown,0,False
+Vinted,e-commerce,unknown,banner,unknown,unknown,1,False
+Virgin Atlantic,airline,none,banner,none,none,1,False
+Visa,finance,banner,banner,none,none,2,False
+Vodafone,telecom,banner,banner,none,none,2,False
+Volkswagen,auto,banner,none,none,banner,2,False
+Volvo,auto,unknown,unknown,unknown,unknown,0,False
+Vontobel,finance,banner,banner,none,none,2,False
+Wall Street Journal,media,none,none,none,none,0,False
+Warner Bros. Discovery,entertainment,none,banner,none,none,1,False
+Washington Post,media,unknown,unknown,unknown,unknown,0,False
+Wayfair,e-commerce,none,none,none,none,0,False
+WebMD,health information,banner,banner,none,none,2,False
+WhatsApp,platform,none,none,none,none,0,False
+Wise,finance,banner,banner,none,none,2,False
+Wix,software,banner,none,none,banner,2,False
+World Economic Forum,nonprofit,unknown,banner,unknown,unknown,1,False
+WWF,nonprofit,none,none,none,none,0,False
+X,platform,none,none,none,none,0,False
+Xiaomi,consumer tech,unknown,unknown,unknown,unknown,0,False
+Yahoo,media,none,none,none,none,0,False
+YouTube,platform,banner,banner,none,none,2,False
+Zara,retail,unknown,unknown,unknown,unknown,0,False
+Zoom,platform,banner,banner,none,none,2,False
+Zurich Insurance,insurance,none,none,none,none,0,False

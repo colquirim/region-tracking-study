@@ -1,0 +1,58 @@
+{
+ "pre": [
+  {
+   "name": "greenpeace",
+   "domain": ".www.greenpeace.org",
+   "path": "/",
+   "expires": 1826470891,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "gp_nro",
+   "domain": ".www.greenpeace.org",
+   "path": "/",
+   "expires": 1797526891,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".hs-analytics.net",
+   "path": "/",
+   "expires": 1794936691.603486,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_vwo_uuid_v2",
+   "domain": ".greenpeace.org",
+   "path": "/",
+   "expires": 1826557291,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_gcl_au",
+   "domain": ".greenpeace.org",
+   "path": "/",
+   "expires": 1802710891,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "test_cookie",
+   "domain": ".doubleclick.net",
+   "path": "/",
+   "expires": 1794935791.852615,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ]
+}

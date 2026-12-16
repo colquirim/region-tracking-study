@@ -1,0 +1,14 @@
+{
+ "pre": [],
+ "reload": [
+  {
+   "name": "CookieConsent",
+   "domain": "global.honda",
+   "path": "/",
+   "expires": 1826462684,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

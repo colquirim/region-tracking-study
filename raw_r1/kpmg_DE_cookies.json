@@ -1,0 +1,141 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".kpmg.com",
+   "path": "/xx",
+   "expires": 1826460221,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "affinity",
+   "domain": "kpmg.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "gig_canary",
+   "domain": "cdns.gigya.com",
+   "path": "/",
+   "expires": 1794924820.695945,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "gmid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1826460226.070927,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ucid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1826460226.071056,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "hasGmid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1810562626.071118,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "gig_bootstrap_4_azL3BNfXLB_XWsTbbzd9Vw",
+   "domain": ".kpmg.com",
+   "path": "/",
+   "expires": 1826460225,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".kpmg.com",
+   "path": "/xx",
+   "expires": 1826460229,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".kpmg.com",
+   "path": "/xx",
+   "expires": 1826460234,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "affinity",
+   "domain": "kpmg.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "gig_canary",
+   "domain": "cdns.gigya.com",
+   "path": "/",
+   "expires": 1794924820.695945,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "gmid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1826460226.070927,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ucid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1826460226.071056,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "hasGmid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1810562626.071118,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "gig_bootstrap_4_azL3BNfXLB_XWsTbbzd9Vw",
+   "domain": ".kpmg.com",
+   "path": "/",
+   "expires": 1826460225,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ]
+}

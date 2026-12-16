@@ -1,0 +1,402 @@
+{
+ "pre": [
+  {
+   "name": "_gcl_au",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710697,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "s_nr",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710697,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga_6KTQ7SN9D1",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494697.619481,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494697.730083,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga_BL1R7SNDQE",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494697.648539,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga_DD8KKHPQG0",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494697.675235,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga_C701CQN850",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494697.703601,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga_PQ1C66DEQK",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494697.733717,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_twsid",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1828630697.737155,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_twpid",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1828630697.737916,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_ttp",
+   "domain": ".tiktok.com",
+   "path": "/",
+   "expires": 1802710697.74525,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "_fbp",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710697,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_tt_enable_cookie",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710697,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ttp",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710697,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "muc_ads",
+   "domain": ".t.co",
+   "path": "/",
+   "expires": 1829494698.010767,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".t.co",
+   "path": "/",
+   "expires": 1794936498.010788,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id_marketing",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040591,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id_ads",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040616,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "personalization_id",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040624,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040655,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1794936498.040693,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ttcsid",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710698,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ttcsid_COSTASBC77U6LQO14S20",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710698,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "FPID",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494699.468899,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "FPLC",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1795006699.468945,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "FPGSID",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1794936499.468965,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  }
+ ],
+ "reload": [
+  {
+   "name": "_ttp",
+   "domain": ".tiktok.com",
+   "path": "/",
+   "expires": 1802710709.930849,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "muc_ads",
+   "domain": ".t.co",
+   "path": "/",
+   "expires": 1829494698.010767,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".t.co",
+   "path": "/",
+   "expires": 1794936498.010788,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id_marketing",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040591,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id_ads",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040616,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "personalization_id",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040624,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1829494698.040655,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1794936498.040693,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "FPID",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1829494699.468899,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "CookieConsent",
+   "domain": "global.honda",
+   "path": "/",
+   "expires": 1826470704,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_twpid",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1828630707.740466,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "s_nr",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710709,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_fbp",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710709,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_twsid",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1828630709.830088,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_tt_enable_cookie",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710709,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ttp",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710709,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ttcsid",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710710,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ttcsid_COSTASBC77U6LQO14S20",
+   "domain": ".global.honda",
+   "path": "/",
+   "expires": 1802710710,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

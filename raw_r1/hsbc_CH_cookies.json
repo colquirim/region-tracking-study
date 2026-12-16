@@ -1,0 +1,33 @@
+{
+ "pre": [
+  {
+   "name": "utag_main",
+   "domain": ".hsbc.com",
+   "path": "/",
+   "expires": 1826458961,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "CONSENTMGR_GLOBAL-COMMON-DOTCOM-CG1",
+   "domain": ".hsbc.com",
+   "path": "/",
+   "expires": 1826458969,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "utag_main",
+   "domain": ".hsbc.com",
+   "path": "/",
+   "expires": 1826458975,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}

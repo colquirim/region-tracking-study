@@ -1,0 +1,79 @@
+rq,variable,test,comparison,planned,n,statistic,p_raw,p_holm,effect_name,effect,ci_low,ci_high,note
+RQ2,reject_first_screen,Cochran's Q,all regions,overall,17,4.0,0.7504249575042495,,,,,,permutation p-value
+RQ2,reject_first_screen,McNemar (exact),DE vs US,planned,17,,1.0,1.0,difference in share,0.05882352941176472,0.0,0.17647058823529416,
+RQ2,reject_first_screen,McNemar (exact),CH vs DE,planned,17,,1.0,1.0,difference in share,-0.05882352941176472,-0.17647058823529416,0.0,
+RQ2,reject_first_screen,McNemar (exact),HK vs US,planned,17,,1.0,1.0,difference in share,-0.05882352941176461,-0.17647058823529416,0.0,
+RQ2,reject_first_screen,McNemar (exact),DE vs HK,exploratory,17,,0.5,,difference in share,0.11764705882352933,0.0,0.2941176470588235,
+RQ2,reject_first_screen,McNemar (exact),CH vs HK,exploratory,17,,1.0,,difference in share,0.05882352941176461,0.0,0.17647058823529416,
+RQ2,reject_first_screen,McNemar (exact),CH vs US,exploratory,17,,1.0,,difference in share,0.0,0.0,0.0,
+RQ2,reject_clicks,Friedman,all regions,overall,13,3.0000000000000697,0.39162517627107873,,Kendall W,0.07692307692307872,,,
+RQ2,reject_clicks,Wilcoxon signed-rank,DE vs US,planned,13,0.0,1.0,1.0,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,reject_clicks,Wilcoxon signed-rank,CH vs DE,planned,13,0.0,1.0,1.0,rank-biserial r,1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,reject_clicks,Wilcoxon signed-rank,HK vs US,planned,13,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,reject_clicks,Wilcoxon signed-rank,DE vs HK,exploratory,13,0.0,1.0,,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,reject_clicks,Wilcoxon signed-rank,CH vs HK,exploratory,13,0.0,1.0,,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,reject_clicks,Wilcoxon signed-rank,CH vs US,exploratory,13,0.0,1.0,,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,accept_minus_reject_clicks,Friedman,all regions,overall,12,0.0,1.0,,Kendall W,0.0,,,all values identical
+RQ2,accept_minus_reject_clicks,Wilcoxon signed-rank,DE vs US,planned,12,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,accept_minus_reject_clicks,Wilcoxon signed-rank,CH vs DE,planned,12,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,accept_minus_reject_clicks,Wilcoxon signed-rank,HK vs US,planned,12,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,accept_minus_reject_clicks,Wilcoxon signed-rank,DE vs HK,exploratory,12,0.0,1.0,,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,accept_minus_reject_clicks,Wilcoxon signed-rank,CH vs HK,exploratory,12,0.0,1.0,,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,accept_minus_reject_clicks,Wilcoxon signed-rank,CH vs US,exploratory,12,0.0,1.0,,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,area_ratio,Friedman,all regions,overall,12,3.0000000000002567,0.3916251762710489,,Kendall W,0.08333333333334046,,,
+RQ2,area_ratio,Wilcoxon signed-rank,DE vs US,planned,12,0.0,1.0,1.0,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,area_ratio,Wilcoxon signed-rank,CH vs DE,planned,12,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,area_ratio,Wilcoxon signed-rank,HK vs US,planned,12,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,area_ratio,Wilcoxon signed-rank,DE vs HK,exploratory,12,0.0,1.0,,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,area_ratio,Wilcoxon signed-rank,CH vs HK,exploratory,12,0.0,1.0,,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ2,area_ratio,Wilcoxon signed-rank,CH vs US,exploratory,12,0.0,1.0,,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3a,pre_tracking_domains vs reload_tracking_domains,Wilcoxon signed-rank,"before vs after, DE",planned,15,0.0,0.5,1.0,rank-biserial r,1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3a,pre_tracking_domains vs reload_tracking_domains,Wilcoxon signed-rank,"before vs after, CH",planned,15,0.0,0.0625,0.25,rank-biserial r,1.0,0.0,1.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3a,pre_tracking_domains vs reload_tracking_domains,Wilcoxon signed-rank,"before vs after, HK",planned,14,3.0,0.1875,0.5625,rank-biserial r,0.7142857142857143,0.0,1.0,
+RQ3a,pre_tracking_domains vs reload_tracking_domains,Wilcoxon signed-rank,"before vs after, US",planned,14,2.0,0.5,1.0,rank-biserial r,0.6,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3a,pre_third_party_domains vs reload_third_party_domains,Wilcoxon signed-rank,"before vs after, DE",planned,15,0.0,1.0,1.0,rank-biserial r,1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3a,pre_third_party_domains vs reload_third_party_domains,Wilcoxon signed-rank,"before vs after, CH",planned,15,0.0,0.03125,0.125,rank-biserial r,1.0,0.0,1.0,
+RQ3a,pre_third_party_domains vs reload_third_party_domains,Wilcoxon signed-rank,"before vs after, HK",planned,14,10.0,1.0,1.0,rank-biserial r,-0.047619047619047616,0.0,0.0,
+RQ3a,pre_third_party_domains vs reload_third_party_domains,Wilcoxon signed-rank,"before vs after, US",planned,14,4.5,1.0,1.0,rank-biserial r,0.1,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction,Friedman,all regions,overall,13,3.0000000000000306,0.39162517627108445,,Kendall W,0.0769230769230777,,,
+RQ3,reduction,Wilcoxon signed-rank,DE vs US,planned,13,1.0,1.0,1.0,rank-biserial r,-0.3333333333333333,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction,Wilcoxon signed-rank,CH vs DE,planned,13,0.0,0.25,0.75,rank-biserial r,1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction,Wilcoxon signed-rank,HK vs US,planned,13,1.5,0.75,1.0,rank-biserial r,0.5,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction,Wilcoxon signed-rank,DE vs HK,exploratory,13,1.5,0.375,,rank-biserial r,-0.7,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction,Wilcoxon signed-rank,CH vs HK,exploratory,13,1.0,1.0,,rank-biserial r,0.3333333333333333,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction,Wilcoxon signed-rank,CH vs US,exploratory,13,3.5,0.75,,rank-biserial r,0.3,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction_pct,Friedman,all regions,overall,10,2.478260869565188,0.4792326450533383,,Kendall W,0.08260869565217294,,,
+RQ3,reduction_pct,Wilcoxon signed-rank,DE vs US,planned,10,0.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction_pct,Wilcoxon signed-rank,CH vs DE,planned,10,1.0,0.5,1.0,rank-biserial r,0.6666666666666666,0.0,16.65,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction_pct,Wilcoxon signed-rank,HK vs US,planned,10,0.0,0.5,1.0,rank-biserial r,1.0,0.0,13.350000000000001,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction_pct,Wilcoxon signed-rank,DE vs HK,exploratory,10,0.0,0.5,,rank-biserial r,-1.0,-13.350000000000001,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction_pct,Wilcoxon signed-rank,CH vs HK,exploratory,10,1.0,1.0,,rank-biserial r,0.3333333333333333,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,reduction_pct,Wilcoxon signed-rank,CH vs US,exploratory,10,1.0,0.5,,rank-biserial r,0.6666666666666666,0.0,16.65,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,third_party_domains_change,Friedman,all regions,overall,13,6.735849056603771,0.08081112604246371,,Kendall W,0.17271407837445568,,,
+RQ3,third_party_domains_change,Wilcoxon signed-rank,DE vs US,planned,13,3.0,1.0,1.0,rank-biserial r,0.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,third_party_domains_change,Wilcoxon signed-rank,CH vs DE,planned,13,0.0,0.125,0.375,rank-biserial r,-1.0,-1.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,third_party_domains_change,Wilcoxon signed-rank,HK vs US,planned,13,2.0,0.75,1.0,rank-biserial r,0.3333333333333333,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,third_party_domains_change,Wilcoxon signed-rank,DE vs HK,exploratory,13,6.0,0.8125,,rank-biserial r,-0.2,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ3,third_party_domains_change,Wilcoxon signed-rank,CH vs HK,exploratory,13,4.5,0.140625,,rank-biserial r,-0.6785714285714286,-1.0,0.0,
+RQ3,third_party_domains_change,Wilcoxon signed-rank,CH vs US,exploratory,13,4.5,0.28125,,rank-biserial r,-0.5714285714285714,-1.0,0.0,
+RQ4,pre_tracking_domains,Friedman,all regions,overall,17,11.39999999999994,0.009748366061537192,,Kendall W,0.2235294117647047,,,
+RQ4,pre_tracking_domains,Wilcoxon signed-rank,DE vs US,planned,17,1.0,0.5,1.0,rank-biserial r,-0.6666666666666666,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ4,pre_tracking_domains,Wilcoxon signed-rank,CH vs DE,planned,17,0.0,0.015625,0.046875,rank-biserial r,1.0,0.0,1.0,
+RQ4,pre_tracking_domains,Wilcoxon signed-rank,HK vs US,planned,17,2.0,1.0,1.0,rank-biserial r,-0.3333333333333333,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ4,pre_tracking_domains,Wilcoxon signed-rank,DE vs HK,exploratory,17,2.0,0.5,,rank-biserial r,-0.6,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ4,pre_tracking_domains,Wilcoxon signed-rank,CH vs HK,exploratory,17,4.5,0.140625,,rank-biserial r,0.6785714285714286,0.0,1.0,
+RQ4,pre_tracking_domains,Wilcoxon signed-rank,CH vs US,exploratory,17,7.0,0.109375,,rank-biserial r,0.6111111111111112,0.0,1.0,
+RQ4,pre_third_party_domains,Friedman,all regions,overall,17,15.639999999999949,0.0013439054219214364,,Kendall W,0.30666666666666564,,,
+RQ4,pre_third_party_domains,Wilcoxon signed-rank,DE vs US,planned,17,6.0,0.875,1.0,rank-biserial r,-0.2,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ4,pre_third_party_domains,Wilcoxon signed-rank,CH vs DE,planned,17,0.0,0.0078125,0.0234375,rank-biserial r,1.0,0.0,2.0,
+RQ4,pre_third_party_domains,Wilcoxon signed-rank,HK vs US,planned,17,0.0,0.5,1.0,rank-biserial r,-1.0,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ4,pre_third_party_domains,Wilcoxon signed-rank,DE vs HK,exploratory,17,6.5,0.875,,rank-biserial r,0.13333333333333333,0.0,0.0,fewer than 6 non-tied pairs: p<0.05 is impossible
+RQ4,pre_third_party_domains,Wilcoxon signed-rank,CH vs HK,exploratory,17,4.0,0.013671875,,rank-biserial r,0.8545454545454545,0.0,2.0,
+RQ4,pre_third_party_domains,Wilcoxon signed-rank,CH vs US,exploratory,17,7.0,0.025390625,,rank-biserial r,0.7454545454545455,0.0,2.0,
+RQ4,persists,Cochran's Q,all regions,overall,13,3.0,1.0,,,,,,permutation p-value
+RQ4,persists,McNemar (exact),DE vs US,planned,13,,1.0,1.0,difference in share,0.0,0.0,0.0,
+RQ4,persists,McNemar (exact),CH vs DE,planned,13,,1.0,1.0,difference in share,-0.07692307692307687,-0.23076923076923084,0.0,
+RQ4,persists,McNemar (exact),HK vs US,planned,13,,1.0,1.0,difference in share,0.0,0.0,0.0,
+RQ4,persists,McNemar (exact),DE vs HK,exploratory,13,,1.0,,difference in share,0.0,0.0,0.0,
+RQ4,persists,McNemar (exact),CH vs HK,exploratory,13,,1.0,,difference in share,-0.07692307692307687,-0.23076923076923084,0.0,
+RQ4,persists,McNemar (exact),CH vs US,exploratory,13,,1.0,,difference in share,-0.07692307692307687,-0.23076923076923084,0.0,

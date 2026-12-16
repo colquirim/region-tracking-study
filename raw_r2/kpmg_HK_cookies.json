@@ -1,0 +1,105 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".kpmg.com",
+   "path": "/xx",
+   "expires": 1826468214,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "affinity",
+   "domain": "kpmg.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "gig_canary",
+   "domain": "cdns.gigya.com",
+   "path": "/",
+   "expires": 1794932813.238803,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".kpmg.com",
+   "path": "/xx",
+   "expires": 1826468223,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".kpmg.com",
+   "path": "/xx",
+   "expires": 1826468229,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "affinity",
+   "domain": "kpmg.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "gig_canary",
+   "domain": "cdns.gigya.com",
+   "path": "/",
+   "expires": 1794932813.238803,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "gmid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1826468230.840022,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "ucid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1826468230.840164,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "hasGmid",
+   "domain": ".login.kpmg.com",
+   "path": "/",
+   "expires": 1810570630.840211,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "gig_bootstrap_4_azL3BNfXLB_XWsTbbzd9Vw",
+   "domain": ".kpmg.com",
+   "path": "/",
+   "expires": 1826468230,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ]
+}

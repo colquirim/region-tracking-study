@@ -1,0 +1,170 @@
+CONSENT-BANNER EXPERIMENT - RESULTS SUMMARY
+============================================================
+Sites in the data: 17; regions: DE, CH, HK, US (CA); rounds loaded: 3 (r1, r2, r3)
+Across-region tests use only sites measured in ALL regions for that measure (n is shown each time).
+Wording: 'consistent with a difference' = adjusted p < 0.05; otherwise 'no detectable difference at this sample size'
+(not 'no difference'). Tracking counts use a partial tracker list and are an undercount.
+Pair differences are FIRST region minus SECOND (e.g. 'DE vs US' = DE minus US). Square brackets are 95% bootstrap intervals.
+Planned pairs (DE vs US, CH vs DE, HK vs US) are Holm-corrected within each measure; exploratory pairs are not.
+
+DESCRIPTIVES (per region, one value per site)
+ region  sites  consent_mechanism_seen  reject_on_first_screen  median_clicks_to_reject  reject_completed  median_tracking_before  median_tracking_after  tracking_persists  choice_not_kept_after_reload  n_clean  n_partial  n_ineffective  n_no tracking before  n_no reject possible
+     DE     17                     1.0                    0.82                      1.0              0.88                     2.0                    2.0               0.87                          0.13        0          2             11                     2                     2
+     CH     17                     1.0                    0.76                      1.0              0.88                     3.0                    2.0               0.80                          0.13        1          4              8                     2                     2
+     HK     17                     1.0                    0.71                      1.0              0.82                     2.0                    2.0               0.86                          0.07        1          4              7                     2                     3
+US (CA)     17                     1.0                    0.76                      1.0              0.82                     2.0                    2.0               0.86                          0.07        1          2              9                     2                     3
+
+------------------------------------------------------------
+RQ2  Does banner design differ by region?
+
+Reject button on the first screen (yes/no)  [RQ2]
+  Yes in: DE 14/17, CH 13/17, HK 12/17, US (CA) 13/17  (n = 17 sites)
+  Overall (Cochran's Q = 4.00, permutation p = 0.750): no detectable difference at this sample size
+  PLANNED     DE vs US: DE-only 1, US-only 0; share difference +0.06 [+0.00, +0.18]; McNemar (exact) p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  PLANNED     CH vs DE: CH-only 0, DE-only 1; share difference -0.06 [-0.18, +0.00]; McNemar (exact) p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  PLANNED     HK vs US: HK-only 0, US-only 1; share difference -0.06 [-0.18, +0.00]; McNemar (exact) p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  exploratory DE vs HK: DE-only 2, HK-only 0; share difference +0.12 [+0.00, +0.29]; McNemar (exact) p = 0.500 (not corrected) -> no detectable difference at this sample size
+  exploratory CH vs HK: CH-only 1, HK-only 0; share difference +0.06 [+0.00, +0.18]; McNemar (exact) p = 1.000 (not corrected) -> no detectable difference at this sample size
+  exploratory CH vs US: CH-only 0, US-only 0; share difference +0.00 [+0.00, +0.00]; McNemar (exact) p = 1.000 (not corrected) -> no detectable difference at this sample size
+
+Clicks needed to reject  [RQ2]
+  Median in: DE 1.0, CH 1.0, HK 1.0, US (CA) 1.0  (n = 13 sites)
+  Overall (Friedman chi2 = 3.00, p = 0.392, Kendall's W = 0.08): no detectable difference at this sample size
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +0.00], r = +1.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+
+extra clicks needed to accept less than to reject (accept clicks - reject clicks; pre-screen estimate)  [RQ2]
+  Median in: DE 0.0, CH 0.0, HK 0.0, US (CA) 0.0  (n = 12 sites)
+  Overall (Friedman chi2 = 0.00, p = 1.000, Kendall's W = 0.00): no detectable difference at this sample size
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+
+accept button area / reject button area (pre-screen; above 1 = accept is bigger)  [RQ2]
+  Median in: DE 1.0, CH 1.0, HK 1.0, US (CA) 1.0  (n = 12 sites)
+  Overall (Friedman chi2 = 3.00, p = 0.392, Kendall's W = 0.08): no detectable difference at this sample size
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs US: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+
+------------------------------------------------------------
+RQ3  Does rejecting reduce tracking, and does the reduction differ by region?
+
+RQ3a  Does rejecting reduce tracking inside each region? (before vs after the reject choice, same page)
+  tracking domains, DE: median before 2.0 -> after 2.0 (n = 15); median change +0.0 [+0.0, +0.0] before-minus-after; Wilcoxon p = 0.500, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  tracking domains, CH: median before 3.0 -> after 2.0 (n = 15); median change +0.0 [+0.0, +1.0] before-minus-after; Wilcoxon p = 0.062, Holm-adjusted p = 0.250 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  tracking domains, HK: median before 2.5 -> after 2.0 (n = 14); median change +0.0 [+0.0, +1.0] before-minus-after; Wilcoxon p = 0.188, Holm-adjusted p = 0.562 -> no detectable difference at this sample size
+  tracking domains, US (CA): median before 2.0 -> after 2.0 (n = 14); median change +0.0 [+0.0, +0.0] before-minus-after; Wilcoxon p = 0.500, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  third-party domains (no tracker list needed), DE: median before 4.0 -> after 4.0 (n = 15); median change +0.0 [+0.0, +0.0] before-minus-after; Wilcoxon p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  third-party domains (no tracker list needed), CH: median before 4.0 -> after 4.0 (n = 15); median change +0.0 [+0.0, +1.0] before-minus-after; Wilcoxon p = 0.031, Holm-adjusted p = 0.125 -> no detectable difference at this sample size
+  third-party domains (no tracker list needed), HK: median before 4.0 -> after 4.0 (n = 14); median change +0.0 [+0.0, +0.0] before-minus-after; Wilcoxon p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  third-party domains (no tracker list needed), US (CA): median before 4.0 -> after 4.0 (n = 14); median change +0.0 [+0.0, +0.0] before-minus-after; Wilcoxon p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+
+Tracking domains removed by rejecting (before minus after)  [RQ3]
+  Median in: DE 0.0, CH 0.0, HK 0.0, US (CA) 0.0  (n = 13 sites)
+  Overall (Friedman chi2 = 3.00, p = 0.392, Kendall's W = 0.08): no detectable difference at this sample size
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = -0.33; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +0.00], r = +1.00; Wilcoxon signed-rank p = 0.250, Holm-adjusted p = 0.750 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = +0.50; Wilcoxon signed-rank p = 0.750, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = -0.70; Wilcoxon signed-rank p = 0.375 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [+0.00, +0.00], r = +0.33; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs US: median difference +0.00 [+0.00, +0.00], r = +0.30; Wilcoxon signed-rank p = 0.750 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+
+Share of tracking domains removed (%)  [RQ3]
+  Median in: DE 0.0, CH 0.0, HK 0.0, US (CA) 0.0  (n = 10 sites)
+  Overall (Friedman chi2 = 2.48, p = 0.479, Kendall's W = 0.08): no detectable difference at this sample size
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +16.65], r = +0.67; Wilcoxon signed-rank p = 0.500, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +13.35], r = +1.00; Wilcoxon signed-rank p = 0.500, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [-13.35, +0.00], r = -1.00; Wilcoxon signed-rank p = 0.500 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [+0.00, +0.00], r = +0.33; Wilcoxon signed-rank p = 1.000 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs US: median difference +0.00 [+0.00, +16.65], r = +0.67; Wilcoxon signed-rank p = 0.500 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+
+Change in third-party domains after reject (after minus before; robustness check without the tracker list)  [RQ3]
+  Median in: DE 0.0, CH 0.0, HK 0.0, US (CA) 0.0  (n = 13 sites)
+  Overall (Friedman chi2 = 6.74, p = 0.081, Kendall's W = 0.17): no detectable difference at this sample size
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = +0.00; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [-1.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 0.125, Holm-adjusted p = 0.375 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = +0.33; Wilcoxon signed-rank p = 0.750, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = -0.20; Wilcoxon signed-rank p = 0.812 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [-1.00, +0.00], r = -0.68; Wilcoxon signed-rank p = 0.141 (not corrected) -> no detectable difference at this sample size
+  exploratory CH vs US: median difference +0.00 [-1.00, +0.00], r = -0.57; Wilcoxon signed-rank p = 0.281 (not corrected) -> no detectable difference at this sample size
+
+------------------------------------------------------------
+RQ4  Tracking before any choice, and does tracking persist after reject?
+
+Tracking domains contacted before any choice  [RQ4]
+  Median in: DE 2.0, CH 3.0, HK 2.0, US (CA) 2.0  (n = 17 sites)
+  Overall (Friedman chi2 = 11.40, p = 0.010, Kendall's W = 0.22): consistent with a difference
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = -0.67; Wilcoxon signed-rank p = 0.500, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +1.00], r = +1.00; Wilcoxon signed-rank p = 0.016, Holm-adjusted p = 0.047 -> consistent with a difference
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = -0.33; Wilcoxon signed-rank p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = -0.60; Wilcoxon signed-rank p = 0.500 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +0.00 [+0.00, +1.00], r = +0.68; Wilcoxon signed-rank p = 0.141 (not corrected) -> no detectable difference at this sample size
+  exploratory CH vs US: median difference +0.00 [+0.00, +1.00], r = +0.61; Wilcoxon signed-rank p = 0.109 (not corrected) -> no detectable difference at this sample size
+
+Third-party domains contacted before any choice (robustness check)  [RQ4]
+  Median in: DE 4.0, CH 5.0, HK 4.0, US (CA) 4.0  (n = 17 sites)
+  Overall (Friedman chi2 = 15.64, p = 0.001, Kendall's W = 0.31): consistent with a difference
+  PLANNED     DE vs US: median difference +0.00 [+0.00, +0.00], r = -0.20; Wilcoxon signed-rank p = 0.875, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  PLANNED     CH vs DE: median difference +0.00 [+0.00, +2.00], r = +1.00; Wilcoxon signed-rank p = 0.008, Holm-adjusted p = 0.023 -> consistent with a difference
+  PLANNED     HK vs US: median difference +0.00 [+0.00, +0.00], r = -1.00; Wilcoxon signed-rank p = 0.500, Holm-adjusted p = 1.000 -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory DE vs HK: median difference +0.00 [+0.00, +0.00], r = +0.13; Wilcoxon signed-rank p = 0.875 (not corrected) -> no detectable difference at this sample size  [fewer than 6 non-tied pairs: p<0.05 is impossible]
+  exploratory CH vs HK: median difference +1.00 [+0.00, +2.00], r = +0.85; Wilcoxon signed-rank p = 0.014 (not corrected) -> consistent with a difference
+  exploratory CH vs US: median difference +1.00 [+0.00, +2.00], r = +0.75; Wilcoxon signed-rank p = 0.025 (not corrected) -> consistent with a difference
+
+Tracking persists after reject (>= 1 tracking domain still contacted)  [RQ4]
+  Yes in: DE 11/13, CH 10/13, HK 11/13, US (CA) 11/13  (n = 13 sites)
+  Overall (Cochran's Q = 3.00, permutation p = 1.000): no detectable difference at this sample size
+  PLANNED     DE vs US: DE-only 0, US-only 0; share difference +0.00 [+0.00, +0.00]; McNemar (exact) p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  PLANNED     CH vs DE: CH-only 0, DE-only 1; share difference -0.08 [-0.23, +0.00]; McNemar (exact) p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  PLANNED     HK vs US: HK-only 0, US-only 0; share difference +0.00 [+0.00, +0.00]; McNemar (exact) p = 1.000, Holm-adjusted p = 1.000 -> no detectable difference at this sample size
+  exploratory DE vs HK: DE-only 0, HK-only 0; share difference +0.00 [+0.00, +0.00]; McNemar (exact) p = 1.000 (not corrected) -> no detectable difference at this sample size
+  exploratory CH vs HK: CH-only 0, HK-only 1; share difference -0.08 [-0.23, +0.00]; McNemar (exact) p = 1.000 (not corrected) -> no detectable difference at this sample size
+  exploratory CH vs US: CH-only 0, US-only 1; share difference -0.08 [-0.23, +0.00]; McNemar (exact) p = 1.000 (not corrected) -> no detectable difference at this sample size
+
+Banner shown again after reload (choice may not have been kept): DE 2/15, CH 2/15, HK 1/14, US (CA) 1/14
+
+------------------------------------------------------------
+
+RQ5 (exploratory only)  Do harder-to-reject banners go with less effective rejection? (Spearman correlation per region: clicks needed to reject vs tracking domains removed)
+  DE: rho = -0.10, p = 0.710 (n = 15) - a pattern to describe, not a finding
+  CH: rho = +0.57, p = 0.027 (n = 15) - a pattern to describe, not a finding
+  HK: rho = +0.39, p = 0.163 (n = 14) - a pattern to describe, not a finding
+  US (CA): rho = -0.09, p = 0.769 (n = 14) - a pattern to describe, not a finding
+
+------------------------------------------------------------
+CHECKS OF THE METHOD
+
+METHOD CHECK 1  Repeatability: do two visits to the same site from the same region agree?
+  DE (3 round pair(s), avg): first-screen reject agrees 1.00, reject completed agrees 1.00, 'tracking persists' agrees 1.00, rank correlation of tracking domains before 0.98, after 0.91
+  CH (3 round pair(s), avg): first-screen reject agrees 1.00, reject completed agrees 1.00, 'tracking persists' agrees 0.96, rank correlation of tracking domains before 0.98, after 0.96
+  HK (3 round pair(s), avg): first-screen reject agrees 1.00, reject completed agrees 1.00, 'tracking persists' agrees 0.95, rank correlation of tracking domains before 0.98, after 0.95
+  US (CA) (3 round pair(s), avg): first-screen reject agrees 1.00, reject completed agrees 1.00, 'tracking persists' agrees 1.00, rank correlation of tracking domains before 1.00, after 1.00
+  Reading it: agreement near 1.00 / correlation near 1.00 means a single visit is a stable measure.
+
+METHOD CHECK 2  Does the VPN reproduce what a real Swiss connection sees? (CH direct vs CH via VPN, same sites)
+  17 sites measured both ways.
+  has_mechanism: same answer at 17/17 sites (100%); direct-only 0, vpn-only 0, McNemar p = 1.000
+  reject_first_screen: same answer at 17/17 sites (100%); direct-only 0, vpn-only 0, McNemar p = 1.000
+  reject_done: same answer at 17/17 sites (100%); direct-only 0, vpn-only 0, McNemar p = 1.000
+  persists: same answer at 14/15 sites (93%); direct-only 0, vpn-only 1, McNemar p = 1.000
+  reject_clicks: Spearman rho = 1.00, median difference direct-vpn = +0.0 [+0.0, +0.0], Wilcoxon p = 1.000 (n = 15)
+  pre_tracking_domains: Spearman rho = 0.77, median difference direct-vpn = +0.0 [+0.0, +1.0], Wilcoxon p = 0.031 (n = 17)
+  reload_tracking_domains: Spearman rho = 0.68, median difference direct-vpn = +0.0 [+0.0, +0.0], Wilcoxon p = 0.625 (n = 15)
+  reduction: Spearman rho = 0.85, median difference direct-vpn = +0.0 [+0.0, +0.0], Wilcoxon p = 0.250 (n = 15)
+  Reading it: high agreement and no significant difference supports using VPN exits for DE/HK/US. A clear disagreement means comparisons involving Switzerland (especially CH vs DE) are less certain.
+
+------------------------------------------------------------
+Files written: summary.txt, tests.csv, descriptives.csv, site_region.csv, visits_clean.csv, data_quality.txt, repeatability.csv, ch_control.csv (if applicable), fig1-fig4 .png
+Limits to state in the paper: sites that show a banner everywhere; one VPN provider; one California exit; data-centre IPs; partial tracker list; behaviour, not legal compliance.

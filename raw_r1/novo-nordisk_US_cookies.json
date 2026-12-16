@@ -1,0 +1,51 @@
+{
+ "pre": [
+  {
+   "name": "affinity",
+   "domain": "www.novonordisk.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.novonordisk.com",
+   "path": "/",
+   "expires": 1826463638,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ],
+ "reload": [
+  {
+   "name": "affinity",
+   "domain": "www.novonordisk.com",
+   "path": "/",
+   "expires": -1,
+   "secure": true,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".www.novonordisk.com",
+   "path": "/",
+   "expires": 1826463639,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".www.novonordisk.com",
+   "path": "/",
+   "expires": 1826463645,
+   "secure": true,
+   "httpOnly": false,
+   "sameSite": "None"
+  }
+ ]
+}

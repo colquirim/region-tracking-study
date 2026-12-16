@@ -1,0 +1,51 @@
+{
+ "pre": [
+  {
+   "name": "OptanonConsent",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826460131,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "ak_bmsc",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1794931329.617995,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  }
+ ],
+ "reload": [
+  {
+   "name": "ak_bmsc",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1794931329.617995,
+   "secure": false,
+   "httpOnly": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonAlertBoxClosed",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826460139,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".home.barclays",
+   "path": "/",
+   "expires": 1826460144,
+   "secure": false,
+   "httpOnly": false,
+   "sameSite": "Lax"
+  }
+ ]
+}
